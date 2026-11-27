@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heyang Shang</title>
+  <meta name="description" content="The academic profile of Heyang Shang, PhD student in Computer Science at Tsinghua University researching theoretical computer science, algorithmic economics, and the economics of AI." />
+  <meta name="author" content="Heyang Shang" />
+  <meta name="google-site-verification" content="i9VVSGt5DIk7prDl8k0IYmNIpNSB-9EJ6vS-nTHdlDI" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Heyang Shang" />
+  <meta property="og:description" content="PhD student in Computer Science at Tsinghua University. Interested in theoretical computer science, economics, and the economics of AI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://heyangshang.github.io/" />
+  <meta property="og:image" content="https://heyangshang.github.io/assets/img/prof-web.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/img/profilebackblack.png" />
+  <link rel="apple-touch-icon" href="assets/img/profilebackblack.png" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Theme initialization before paint to prevent flicker -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Reading progress hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Subtle architectural paper backdrop motif -->
+  <div class="ambient-backdrop" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Heyang Shang Home">
+        <img
+          src="assets/img/profileblack.png"
+          alt=""
+          class="brand-monogram"
+          width="28"
+          height="28"
+        />
+        <span class="brand-name">Heyang Shang</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#news">News</a>
+        <a class="nav-link" href="#publications">Publications</a>
+        <a class="nav-link" href="#miscellaneous">Misc</a>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Switch light / dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="site-main">
+    <!-- Hero / About Section -->
+    <section id="about" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>PhD Student · Tsinghua University</span>
+            </div>
+
+            <h1 class="hero-title">
+              Heyang Shang
+              <span class="hero-cn" lang="zh-CN">赏鹤阳</span>
+            </h1>
+
+            <div class="bio-prose">
+              <p>
+                I am Heyang Shang, a first-year PhD student in the
+                <a href="https://www.cs.tsinghua.edu.cn/csen/" target="_blank" rel="noopener noreferrer">Department of Computer Science and Technology</a>
+                at
+                <a href="https://www.tsinghua.edu.cn/en/" target="_blank" rel="noopener noreferrer">Tsinghua University</a>,
+                advised by
+                <a href="https://theory.cs.tsinghua.edu.cn/author/jing-chen-%E9%99%88%E5%A9%A7/" target="_blank" rel="noopener noreferrer">Prof. Jing Chen</a>.
+              </p>
+
+              <p>
+                Previously, I graduated from the
+                <a href="https://iiis.tsinghua.edu.cn/en/yaoclass/" target="_blank" rel="noopener noreferrer">Institute for Interdisciplinary Information Sciences (Yao Class)</a>
+                at Tsinghua University.
+              </p>
+
+              <p>
+                I am interested in the intersection of theoretical computer science and economics. Recently, I have become interested in the economics of AI.
+              </p>
+            </div>
+
+            <div class="hero-actions">
+              <a class="action-pill action-pill-primary" href="#publications">
+                <span>Publications</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14"></path>
+                  <path d="m19 12-7 7-7-7"></path>
+                </svg>
+              </a>
+              <a class="action-pill" href="https://clifeast.github.io" target="_blank" rel="noopener noreferrer">
+                <span>Personal Blog</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-portrait-wrap">
+            <button
+              type="button"
+              class="portrait-frame"
+              id="portraitTrigger"
+              aria-label="Enlarge portrait photo"
+              title="Click to view full portrait"
+            >
+              <img
+                src="assets/img/prof-web.jpg"
+                alt="Heyang Shang in Tsinghua graduation regalia in front of Shui Mu Qing Hua"
+                class="portrait-img"
+                width="900"
+                height="1200"
+                fetchpriority="high"
+              />
+              <span class="portrait-zoom-hint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m15 3 6 6"></path>
+                  <path d="M21 3h-6"></path>
+                  <path d="M21 3v6"></path>
+                  <path d="m9 21-6-6"></path>
+                  <path d="M3 21h6"></path>
+                  <path d="M3 21v-6"></path>
+                </svg>
+              </span>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index" aria-hidden="true">01</span>
+            <h2 class="section-title">News</h2>
+          </div>
+        </div>
+
+        <ol class="news-list">
+          <li class="news-item">
+            <time class="news-date" datetime="2026-10-05">Oct 2026</time>
+            <p class="news-text">
+              An AI-assisted manuscript,
+              &ldquo;<a href="#shang2026randomofferer" class="paper-jump">An Improved Upper Bound for the Random-Offerer Mechanism in Bilateral Trade via Recursive Hard Instances</a>,&rdquo;
+              is now available on arXiv.
+            </p>
+          </li>
+
+          <li class="news-item">
+            <time class="news-date" datetime="2026-09-24">Sep 2026</time>
+            <p class="news-text">
+              Our paper,
+              &ldquo;<a href="#leme2023bayesianconversations" class="paper-jump">Bayesian Conversations</a>,&rdquo;
+              has been accepted to <strong>WINE 2026</strong>!
+            </p>
+          </li>
+
+          <li class="news-item">
+            <time class="news-date" datetime="2025-02-04">Feb 2025</time>
+            <p class="news-text">
+              This website is created!
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Publications & Manuscripts Section -->
+    <section id="publications" class="content-section">
+      <div class="container">
+        <div class="section-header section-header-wrap">
+          <div class="section-title-group">
+            <span class="section-index" aria-hidden="true">02</span>
+            <h2 class="section-title">Research</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter research items">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="publication">
+              Publications <span class="filter-count">1</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="manuscript">
+              Manuscripts <span class="filter-count">1</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="research-note">
+          <span class="alpha-beta-inline">(α-β)</span> indicates that the authors are sorted in alphabetical order.
+        </p>
+
+        <!-- Conference / Journal Publications -->
+        <div class="pub-group" data-group="publication">
+          <h3 class="pub-group-label">Publications</h3>
+
+          <article class="pub-card" id="leme2023bayesianconversations" data-category="publication">
+            <div class="pub-meta-row">
+              <span class="venue-badge venue-badge-conference">WINE 2026</span>
+              <span class="pub-year">2026</span>
+              <span class="pub-tag">Selected</span>
+            </div>
+
+            <h4 class="pub-title">Bayesian Conversations</h4>
+
+            <p class="pub-authors">
+              <span class="alpha-beta" title="Authors listed in alphabetical order">(α-β)</span>
+              <a href="https://www.renatoppl.com/" target="_blank" rel="noopener noreferrer">Renato Paes Leme</a>,
+              <a href="https://jschnei.github.io/" target="_blank" rel="noopener noreferrer">Jon Schneider</a>,
+              <strong class="author-self">Heyang Shang</strong>, and
+              <a href="https://sites.google.com/view/shuran-zheng" target="_blank" rel="noopener noreferrer">Shuran Zheng</a>
+            </p>
+
+            <p class="pub-venue">WINE 2026</p>
+
+            <div class="pub-links">
+              <a class="pub-btn" href="https://arxiv.org/abs/2307.08827" target="_blank" rel="noopener noreferrer">
+                <span>arXiv</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+              <a class="pub-btn" href="assets/pdf/Slides_Bayesian_Conversation.pdf" target="_blank" rel="noopener noreferrer">
+                <span>Slides</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                </svg>
+              </a>
+              <button type="button" class="pub-btn bibtex-toggle" aria-expanded="false" aria-controls="bib-leme2023bayesianconversations">
+                <span>BibTeX</span>
+              </button>
+            </div>
+
+            <div class="bibtex-drawer" id="bib-leme2023bayesianconversations" hidden>
+              <div class="bibtex-header">
+                <span class="bibtex-label">BibTeX Citation</span>
+                <button type="button" class="bibtex-copy" data-copy-target="code-leme2023bayesianconversations">
+                  Copy
+                </button>
+              </div>
+              <pre><code id="code-leme2023bayesianconversations">@inproceedings{leme2023bayesianconversations,
+  title     = {Bayesian Conversations},
+  author    = {Paes Leme, Renato and Schneider, Jon and Shang, Heyang and Zheng, Shuran},
+  booktitle = {WINE 2026},
+  year      = {2026},
+  eprint    = {2307.08827},
+  archivePrefix = {arXiv}
+}</code></pre>
+            </div>
+          </article>
+        </div>
+
+        <!-- Manuscripts / Preprints -->
+        <div class="pub-group" id="manuscripts" data-group="manuscript">
+          <h3 class="pub-group-label">Manuscripts</h3>
+
+          <article class="pub-card" id="shang2026randomofferer" data-category="manuscript">
+            <div class="pub-meta-row">
+              <span class="venue-badge venue-badge-preprint">arXiv</span>
+              <span class="pub-year">2026</span>
+            </div>
+
+            <h4 class="pub-title">
+              An Improved Upper Bound for the Random-Offerer Mechanism in Bilateral Trade via Recursive Hard Instances
+            </h4>
+
+            <p class="pub-authors">
+              <strong class="author-self">Heyang Shang</strong> and
+              <a href="https://theory.cs.tsinghua.edu.cn/author/jing-chen-%E9%99%88%E5%A9%A7/" target="_blank" rel="noopener noreferrer">Jing Chen</a>
+            </p>
+
+            <p class="pub-venue">arXiv preprint, 2026</p>
+
+            <div class="pub-links">
+              <a class="pub-btn" href="https://arxiv.org/abs/2610.06547" target="_blank" rel="noopener noreferrer">
+                <span>arXiv</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+              <button type="button" class="pub-btn bibtex-toggle" aria-expanded="false" aria-controls="bib-shang2026randomofferer">
+                <span>BibTeX</span>
+              </button>
+            </div>
+
+            <div class="bibtex-drawer" id="bib-shang2026randomofferer" hidden>
+              <div class="bibtex-header">
+                <span class="bibtex-label">BibTeX Citation</span>
+                <button type="button" class="bibtex-copy" data-copy-target="code-shang2026randomofferer">
+                  Copy
+                </button>
+              </div>
+              <pre><code id="code-shang2026randomofferer">@article{shang2026randomofferer,
+  title   = {An Improved Upper Bound for the Random-Offerer Mechanism in Bilateral Trade via Recursive Hard Instances},
+  author  = {Shang, Heyang and Chen, Jing},
+  journal = {arXiv preprint arXiv:2610.06547},
+  year    = {2026}
+}</code></pre>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Miscellaneous Section -->
+    <section id="miscellaneous" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index" aria-hidden="true">03</span>
+            <h2 class="section-title">Miscellaneous</h2>
+          </div>
+        </div>
+
+        <a class="misc-card" href="https://clifeast.github.io" target="_blank" rel="noopener noreferrer">
+          <div class="misc-card-body">
+            <div class="misc-kicker">Personal Blog · 中文随笔</div>
+            <h3 class="misc-title">Literary Essays &amp; Notes</h3>
+            <p class="misc-desc">
+              Visit my personal blog (in Chinese), where you&rsquo;ll find a collection of my literary essays.
+            </p>
+          </div>
+          <div class="misc-card-action">
+            <span class="misc-domain">clifeast.github.io</span>
+            <span class="misc-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Scholarly Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Heyang Shang</p>
+      <div class="footer-meta">
+        <span>Tsinghua University · Beijing</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <a href="#top" class="footer-top-link">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Resolution Portrait Lightbox -->
+  <div class="lightbox" id="portraitLightbox" role="dialog" aria-modal="true" aria-label="Full portrait of Heyang Shang" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close portrait preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <img src="assets/img/prof.jpg" alt="Heyang Shang at Tsinghua University" class="lightbox-img" />
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
