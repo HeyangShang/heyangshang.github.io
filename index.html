@@ -194,9 +194,25 @@
           </div>
         </div>
 
-        <ol class="news-list">
+        <ol class="news-list" data-news-limit="3">
           <li class="news-item">
-            <time class="news-date" datetime="2026-10-05">Oct 2026</time>
+            <time class="news-date" datetime="2026-12-02">Dec 2, 2026</time>
+            <p class="news-text">
+              I
+              <a
+                href="assets/img/news/wine2026-bayesian-conversations-talk.jpg"
+                class="photo-lightbox-trigger"
+                data-lightbox-src="assets/img/news/wine2026-bayesian-conversations-talk.jpg"
+                data-lightbox-alt="Heyang Shang presenting Bayesian Conversations at WINE 2026"
+                data-lightbox-caption="Presenting &ldquo;Bayesian Conversations&rdquo; at WINE 2026"
+              >gave a talk</a>
+              on &ldquo;<a href="#leme2023bayesianconversations" class="paper-jump">Bayesian Conversations</a>&rdquo;
+              at <strong>WINE 2026</strong>!
+            </p>
+          </li>
+
+          <li class="news-item">
+            <time class="news-date" datetime="2026-10-05">Oct 5, 2026</time>
             <p class="news-text">
               An AI-assisted manuscript,
               &ldquo;<a href="#shang2026randomofferer" class="paper-jump">An Improved Upper Bound for the Random-Offerer Mechanism in Bilateral Trade via Recursive Hard Instances</a>,&rdquo;
@@ -205,21 +221,24 @@
           </li>
 
           <li class="news-item">
-            <time class="news-date" datetime="2026-09-24">Sep 2026</time>
+            <time class="news-date" datetime="2026-09-24">Sep 24, 2026</time>
             <p class="news-text">
               Our paper,
               &ldquo;<a href="#leme2023bayesianconversations" class="paper-jump">Bayesian Conversations</a>,&rdquo;
               has been accepted to <strong>WINE 2026</strong>!
             </p>
           </li>
-
-          <li class="news-item">
-            <time class="news-date" datetime="2025-02-04">Feb 2025</time>
-            <p class="news-text">
-              This website is created!
-            </p>
-          </li>
         </ol>
+
+        <div class="news-actions">
+          <a class="news-more-btn" href="news/">
+            <span>Read more</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -280,7 +299,7 @@
                   <path d="M7 7h10v10"></path>
                 </svg>
               </a>
-              <a class="pub-btn" href="assets/pdf/Slides_Bayesian_Conversation.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pub-btn" href="assets/pdf/Slides_Bayesian_Conversations_WINE2026.pdf" target="_blank" rel="noopener noreferrer">
                 <span>Slides</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
@@ -376,7 +395,7 @@
 
         <a class="misc-card" href="https://blog.heyangshang.top/">
           <div class="misc-card-body">
-            <div class="misc-kicker">Personal Blog · 中文随笔</div>
+            <div class="misc-kicker">Personal Blog</div>
             <h3 class="misc-title">Literary Essays &amp; Notes</h3>
             <p class="misc-desc">
               Visit my personal blog (in Chinese), where you&rsquo;ll find a collection of my literary essays.
@@ -401,24 +420,25 @@
     <div class="container footer-inner">
       <p class="footer-copy">&copy; 2026 Heyang Shang</p>
       <div class="footer-meta">
-        <span>Tsinghua University · Beijing</span>
+        <span class="footer-updated">Last updated <time datetime="2026-12-06">Dec 6, 2026</time></span>
         <span class="footer-sep" aria-hidden="true">/</span>
         <a href="#top" class="footer-top-link">Back to top ↑</a>
       </div>
     </div>
   </footer>
 
-  <!-- Full-Resolution Portrait Lightbox -->
-  <div class="lightbox" id="portraitLightbox" role="dialog" aria-modal="true" aria-label="Full portrait of Heyang Shang" hidden>
+  <!-- Full-Resolution Image Lightbox -->
+  <div class="lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
     <div class="lightbox-backdrop" data-close-lightbox></div>
     <div class="lightbox-content">
-      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close portrait preview">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image preview">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M18 6 6 18"></path>
           <path d="m6 6 12 12"></path>
         </svg>
       </button>
-      <img src="assets/img/prof.jpg" alt="Heyang Shang at Tsinghua University" class="lightbox-img" />
+      <img src="assets/img/prof.jpg" alt="Heyang Shang at Tsinghua University" class="lightbox-img" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption" hidden></p>
     </div>
   </div>
 

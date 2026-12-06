@@ -9,13 +9,14 @@ A lightweight, dependency-free static academic homepage built with semantic HTML
 ```text
 .
 ├── index.html                   # Main homepage (About, News, Research, Miscellaneous)
+├── news/index.html              # Standalone News archive page
+├── archive/                     # Archived legacy files (excluded from public deploy)
 ├── assets/
 │   ├── css/style.css            # Light & dark editorial theme styles
 │   ├── js/main.js               # Theme switcher, filter tabs, BibTeX copy, lightbox
-│   ├── img/                     # Portrait photos & handwritten monogram favicon
+│   ├── img/                     # Portrait photos, news photos & handwritten monogram favicon
 │   └── pdf/                     # Paper slides & PDFs
 ├── publications/index.html      # Redirect stub to /#publications
-├── news/index.html              # Redirect stub to /#news
 ├── miscellaneous/index.html     # Redirect stub to /#miscellaneous
 └── .github/workflows/deploy.yml # Fast static deploy to gh-pages
 ```
