@@ -2,14 +2,238 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>News — Heyang Shang</title>
-  <meta http-equiv="refresh" content="0; url=/#news" />
-  <link rel="canonical" href="https://heyangshang.top/#news" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News · Heyang Shang</title>
+  <meta name="description" content="All news, talks, and publication updates of Heyang Shang." />
+  <meta name="author" content="Heyang Shang" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="News · Heyang Shang" />
+  <meta property="og:description" content="All news, talks, and publication updates of Heyang Shang." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://heyangshang.top/news/" />
+  <meta property="og:image" content="https://heyangshang.top/assets/img/prof-web.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../assets/img/profilebackblack.png" />
+  <link rel="apple-touch-icon" href="../assets/img/profilebackblack.png" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Theme initialization before paint to prevent flicker -->
   <script>
-    window.location.replace("/#news");
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
   </script>
+
+  <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
 <body>
-  <p>Redirecting to <a href="/#news">News</a>…</p>
+  <!-- Reading progress hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Subtle architectural paper backdrop motif -->
+  <div class="ambient-backdrop" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Heyang Shang Home">
+        <img
+          src="../assets/img/profileblack.png"
+          alt=""
+          class="brand-monogram"
+          width="28"
+          height="28"
+        />
+        <span class="brand-name">Heyang Shang</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="../#about">About</a>
+        <a class="nav-link is-active" href="./" aria-current="page">News</a>
+        <a class="nav-link" href="../#publications">Publications</a>
+        <a class="nav-link" href="../#miscellaneous">Misc</a>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Switch light / dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="site-main">
+    <section class="news-archive-section">
+      <div class="container">
+        <header class="archive-page-header">
+          <a class="back-home-link" href="../">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5"></path>
+              <path d="m12 19-7-7 7-7"></path>
+            </svg>
+            <span>Back to Home</span>
+          </a>
+
+          <h1 class="archive-page-title">News</h1>
+        </header>
+
+        <div class="news-timeline">
+          <!-- 2026 -->
+          <section class="news-year-group" aria-labelledby="year-2026">
+            <div class="news-year-col">
+              <h2 class="news-year-heading" id="year-2026">2026</h2>
+            </div>
+
+            <ol class="news-timeline-list">
+              <li class="news-timeline-item is-featured">
+                <span class="news-timeline-dot" aria-hidden="true"></span>
+                <article class="news-card">
+                  <time class="news-card-date" datetime="2026-12-02">Dec 2, 2026</time>
+                  <p class="news-text">
+                    I gave a talk
+                    on &ldquo;<a href="../#leme2023bayesianconversations">Bayesian Conversations</a>&rdquo;
+                    at <strong>WINE 2026</strong>!
+                  </p>
+                  <div class="news-card-media">
+                    <button
+                      type="button"
+                      class="news-photo-thumb photo-lightbox-trigger"
+                      data-lightbox-src="../assets/img/news/wine2026-bayesian-conversations-talk.jpg"
+                      data-lightbox-alt="Heyang Shang presenting Bayesian Conversations at WINE 2026"
+                      data-lightbox-caption="Presenting &ldquo;Bayesian Conversations&rdquo; at WINE 2026"
+                      aria-label="Enlarge WINE 2026 talk photo"
+                      title="Click to enlarge photo"
+                    >
+                      <img
+                        src="../assets/img/news/wine2026-bayesian-conversations-talk.jpg"
+                        alt="Heyang Shang presenting Bayesian Conversations at WINE 2026"
+                        loading="lazy"
+                      />
+                      <span class="news-photo-zoom" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="m15 3 6 6"></path>
+                          <path d="M21 3h-6"></path>
+                          <path d="M21 3v6"></path>
+                          <path d="m9 21-6-6"></path>
+                          <path d="M3 21h6"></path>
+                          <path d="M3 21v-6"></path>
+                        </svg>
+                      </span>
+                    </button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="news-timeline-item">
+                <span class="news-timeline-dot" aria-hidden="true"></span>
+                <article class="news-card">
+                  <time class="news-card-date" datetime="2026-10-05">Oct 5, 2026</time>
+                  <p class="news-text">
+                    An AI-assisted manuscript,
+                    &ldquo;<a href="../#shang2026randomofferer">An Improved Upper Bound for the Random-Offerer Mechanism in Bilateral Trade via Recursive Hard Instances</a>,&rdquo;
+                    is now available on arXiv.
+                  </p>
+                </article>
+              </li>
+
+              <li class="news-timeline-item">
+                <span class="news-timeline-dot" aria-hidden="true"></span>
+                <article class="news-card">
+                  <time class="news-card-date" datetime="2026-09-24">Sep 24, 2026</time>
+                  <p class="news-text">
+                    Our paper,
+                    &ldquo;<a href="../#leme2023bayesianconversations">Bayesian Conversations</a>,&rdquo;
+                    has been accepted to <strong>WINE 2026</strong>!
+                  </p>
+                </article>
+              </li>
+            </ol>
+          </section>
+
+          <!-- 2025 -->
+          <section class="news-year-group" aria-labelledby="year-2025">
+            <div class="news-year-col">
+              <h2 class="news-year-heading" id="year-2025">2025</h2>
+            </div>
+
+            <ol class="news-timeline-list">
+              <li class="news-timeline-item">
+                <span class="news-timeline-dot" aria-hidden="true"></span>
+                <article class="news-card">
+                  <time class="news-card-date" datetime="2025-02-04">Feb 4, 2025</time>
+                  <p class="news-text">
+                    This website is created!
+                  </p>
+                </article>
+              </li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Scholarly Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Heyang Shang</p>
+      <div class="footer-meta">
+        <span class="footer-updated">Last updated <time datetime="2026-12-06">Dec 6, 2026</time></span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <a href="#top" class="footer-top-link">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Resolution Image Lightbox -->
+  <div class="lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption" hidden></p>
+    </div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
 </body>
 </html>

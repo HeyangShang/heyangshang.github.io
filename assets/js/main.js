@@ -179,14 +179,45 @@
   });
 
   /* ------------------------------------------------------------------------
-     Portrait Lightbox
+     News List Limit Safeguard (Max 3 items on Homepage)
+     ------------------------------------------------------------------------ */
+  document.querySelectorAll(".news-list[data-news-limit]").forEach((list) => {
+    const limit = Number(list.dataset.newsLimit);
+    if (!Number.isFinite(limit) || limit <= 0) return;
+
+    Array.from(list.children).forEach((item, index) => {
+      if (index >= limit) {
+        item.hidden = true;
+      }
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     Image Lightbox (Portrait & News Photos)
      ------------------------------------------------------------------------ */
   const portraitTrigger = document.getElementById("portraitTrigger");
-  const lightbox = document.getElementById("portraitLightbox");
+  const lightbox = document.getElementById("imageLightbox") || document.getElementById("portraitLightbox");
   const lightboxClose = document.getElementById("lightboxClose");
+  const lightboxImg = document.getElementById("lightboxImg") || lightbox?.querySelector(".lightbox-img");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  let lastLightboxTrigger = null;
 
-  function openLightbox() {
-    if (!lightbox) return;
+  function openLightbox({ src, alt, caption, triggerEl }) {
+    if (!lightbox || !lightboxImg || !src) return;
+    lastLightboxTrigger = triggerEl || null;
+    lightboxImg.src = src;
+    lightboxImg.alt = alt || "";
+
+    if (lightboxCaption) {
+      if (caption) {
+        lightboxCaption.textContent = caption;
+        lightboxCaption.hidden = false;
+      } else {
+        lightboxCaption.textContent = "";
+        lightboxCaption.hidden = true;
+      }
+    }
+
     lightbox.hidden = false;
     document.body.style.overflow = "hidden";
     if (lightboxClose) lightboxClose.focus();
@@ -196,12 +227,37 @@
     if (!lightbox || lightbox.hidden) return;
     lightbox.hidden = true;
     document.body.style.overflow = "";
-    if (portraitTrigger) portraitTrigger.focus();
+    lastLightboxTrigger = null;
   }
 
   if (portraitTrigger) {
-    portraitTrigger.addEventListener("click", openLightbox);
+    portraitTrigger.addEventListener("click", function () {
+      openLightbox({
+        src: portraitTrigger.dataset.lightboxSrc || "assets/img/prof.jpg",
+        alt: portraitTrigger.dataset.lightboxAlt || "Heyang Shang at Tsinghua University",
+        caption: portraitTrigger.dataset.lightboxCaption || "",
+        triggerEl: portraitTrigger,
+      });
+    });
   }
+
+  document.querySelectorAll(".photo-lightbox-trigger").forEach((trigger) => {
+    trigger.addEventListener("click", function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) {
+        return;
+      }
+      const src = trigger.dataset.lightboxSrc || trigger.getAttribute("href");
+      if (!src) return;
+      event.preventDefault();
+      openLightbox({
+        src,
+        alt: trigger.dataset.lightboxAlt || trigger.textContent.trim(),
+        caption: trigger.dataset.lightboxCaption || "",
+        triggerEl: trigger,
+      });
+    });
+  });
+
   if (lightboxClose) {
     lightboxClose.addEventListener("click", closeLightbox);
   }
