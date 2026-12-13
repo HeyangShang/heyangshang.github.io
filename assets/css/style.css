@@ -1123,8 +1123,16 @@ html[data-theme="dark"] .venue-badge-preprint {
   color: var(--text-muted);
 }
 
-.pub-venue + .pub-note {
+.pub-venue + .pub-note,
+.pub-venue + .pub-notes {
   margin-top: -6px;
+}
+
+.pub-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 16px;
 }
 
 .pub-note {
@@ -1134,6 +1142,10 @@ html[data-theme="dark"] .venue-badge-preprint {
   font-size: 0.86rem;
   line-height: 1.62;
   color: var(--text-muted);
+}
+
+.pub-notes .pub-note {
+  margin: 0;
 }
 
 .pub-note a {
