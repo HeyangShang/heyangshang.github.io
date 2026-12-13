@@ -1123,6 +1123,33 @@ html[data-theme="dark"] .venue-badge-preprint {
   color: var(--text-muted);
 }
 
+.pub-venue + .pub-note {
+  margin-top: -6px;
+}
+
+.pub-note {
+  margin: 0 0 16px;
+  padding-left: 12px;
+  border-left: 2px solid var(--border-strong);
+  font-size: 0.86rem;
+  line-height: 1.62;
+  color: var(--text-muted);
+}
+
+.pub-note a {
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+.pub-note a:hover,
+.pub-note a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
 .pub-links {
   display: flex;
   flex-wrap: wrap;
